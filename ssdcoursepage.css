@@ -1,0 +1,213 @@
+:root {
+    --accent: #6E8FF5;
+    --accent-dark: #3B5BC7;
+    --accent-soft: #232A44;
+    --ink: #E6E7EA;
+    --ink-soft: #9A9FA6;
+    --bg: #14161A;
+    --card: #1C1F24;
+    --border: #2A2E35;
+}
+
+body {
+    background: var(--bg) !important;
+    color: var(--ink) !important;
+    padding: 0 16px 40px;
+    font-size: 17px !important;
+}
+
+table {
+    color: var(--ink) !important;
+}
+
+p,
+li,
+font,
+td {
+    color: inherit;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 28px 0;
+}
+
+a {
+    color: var(--accent) !important;
+    text-decoration: none;
+    transition: color 0.15s ease;
+}
+
+a:hover {
+    color: #A9BCFA !important;
+    text-decoration: underline;
+}
+
+h1 {
+    font-weight: 700 !important;
+    letter-spacing: -0.01em;
+}
+
+h3 {
+    font-weight: 500 !important;
+    color: var(--ink-soft) !important;
+}
+
+b {
+    color: var(--accent);
+}
+
+body>table:first-of-type {
+    background: linear-gradient(135deg, var(--accent-dark), #1B2140) !important;
+    border-radius: 14px;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+    margin-top: 24px !important;
+    overflow: hidden;
+}
+
+body>table:first-of-type h1,
+body>table:first-of-type h3 {
+    color: #FFFFFF !important;
+}
+
+body>table:first-of-type tr:first-child td {
+    padding: 36px 20px 18px !important;
+}
+
+body>table:first-of-type tr:nth-child(2) td {
+    background: rgba(255, 255, 255, 0.06);
+    padding: 14px 12px !important;
+    text-align: center;
+    white-space: nowrap;
+    overflow-x: auto;
+}
+
+body>table:first-of-type tr:nth-child(2) a {
+    color: #FFFFFF !important;
+    font-weight: 600;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: background 0.15s ease;
+}
+
+body>table:first-of-type tr:nth-child(2) a:hover {
+    background: rgba(255, 255, 255, 0.14);
+    text-decoration: none !important;
+}
+
+body>table:first-of-type tr:nth-child(2) hr {
+    display: none;
+}
+
+body>table:first-of-type tr:not(:first-child):not(:nth-child(2)) td {
+    background: var(--card) !important;
+    padding: 24px 28px !important;
+}
+
+table[align="center"][width="10%"],
+table[align="center"][cellspacing="10"] {
+    width: 100% !important;
+    max-width: 1100px !important;
+    margin: 0 auto 24px !important;
+}
+
+table[border="0"] td {
+    background: transparent !important;
+}
+
+table[border="1"]:not(.tg) {
+    background: var(--card) !important;
+    border-radius: 12px !important;
+    border: 1px solid var(--border) !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+table[border="1"]:not(.tg) td {
+    padding: 14px 18px !important;
+    border-color: var(--border) !important;
+    color: var(--ink) !important;
+}
+
+table[border="1"] table[border="1"] {
+    box-shadow: none;
+}
+
+.tg {
+    width: 100% !important;
+    max-width: 1100px !important;
+    margin: 0 auto 24px !important;
+    border-collapse: collapse !important;
+    background: var(--card) !important;
+    border-radius: 12px !important;
+    border: 1px solid var(--border) !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    table-layout: auto;
+}
+
+.tg-7btt,
+.tg-bobw {
+    background: var(--accent-dark) !important;
+    color: #FFFFFF !important;
+    font-weight: 700 !important;
+    padding: 12px 16px !important;
+}
+
+.tg-c3ow,
+.tg-8d8j {
+    padding: 11px 16px !important;
+    border-bottom: 1px solid var(--border) !important;
+    border-right: none !important;
+    border-left: none !important;
+    border-top: none !important;
+    color: var(--ink) !important;
+    background: var(--card) !important;
+}
+
+tr:nth-child(even) .tg-c3ow,
+tbody tr:nth-child(even) .tg-8d8j {
+    background: var(--bg) !important;
+}
+
+tr:hover .tg-c3ow,
+tbody tr:hover .tg-8d8j {
+    background: var(--accent-soft) !important;
+}
+
+.light-text-row {
+    color: #6B6F76 !important;
+    font-style: italic;
+}
+
+td[colspan] {
+    background: #1B2140 !important;
+    color: #FFFFFF !important;
+    padding: 14px 18px !important;
+}
+
+td[colspan] b,
+td[colspan] a {
+    color: #FFFFFF !important;
+}
+
+table[align="center"][width="10%"][border="0"] font {
+    color: var(--ink-soft);
+}
+
+@media (max-width: 640px) {
+    body {
+        font-size: 15px !important;
+    }
+
+    body>table:first-of-type tr:first-child td {
+        padding: 26px 14px 14px !important;
+    }
+
+    table[border="1"]:not(.tg) td,
+    .tg-c3ow,
+    .tg-8d8j {
+        padding: 9px 12px !important;
+    }
+}
